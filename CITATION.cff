@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Interpretable Machine Learning for Slope Stability Prediction and Safety Assessment in Mining and Geotechnical Engineering"
+authors:
+  - family-names: Fissha
+    given-names: Yewuhalashet
+  - family-names: Hosseini
+    given-names: Shahab
